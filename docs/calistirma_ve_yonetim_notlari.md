@@ -209,6 +209,13 @@ Finalize README usage guide
 Prepare final delivery package
 ```
 
+GitHub'da boş repo oluşturduktan sonra hazır push scripti kullanılabilir:
+
+```powershell
+cd C:\Users\MEZARC1\Desktop\network-intrusion-detection-ai
+.\scripts\push_to_github.ps1 -RepoUrl "https://github.com/KULLANICI_ADI/network-intrusion-detection-ai.git"
+```
+
 Ham veri, model dosyası çok büyükse ve GitHub'a koymak istemezsen `.gitignore` zaten bunları dışarıda bırakır. Ancak ödev finalinde model dosyası istenirse dosyayı ayrıca teslim paketine koy.
 
 ## 12. Rapor İçin Doldurulacak Yerler

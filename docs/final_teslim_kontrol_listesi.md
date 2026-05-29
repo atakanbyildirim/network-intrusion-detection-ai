@@ -49,5 +49,11 @@ git branch -M main
 git push -u origin main
 ```
 
-Repo linki final teslim formuna eklenmelidir.
+Alternatif olarak hazır script kullanılabilir:
 
+```powershell
+cd C:\Users\MEZARC1\Desktop\network-intrusion-detection-ai
+.\scripts\push_to_github.ps1 -RepoUrl "https://github.com/KULLANICI_ADI/network-intrusion-detection-ai.git"
+```
+
+Repo linki final teslim formuna eklenmelidir.
